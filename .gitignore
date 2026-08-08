@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# Large data files (>5MB) — see each project's README for download instructions
+salary-prediction-glassdoor/glassdoor_jobs.csv
+salary-prediction-glassdoor/salary_data_cleaned.csv
+salary-prediction-glassdoor/eda_data.csv
+
+# IDE / OS
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
